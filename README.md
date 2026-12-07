@@ -1,85 +1,116 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Arnab Chandra Paul — AI/ML and Data Science profile banner" width="100%"/>
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:1e1b4b,100:090d16&height=220&section=header&text=Arnab%20Chandra%20Paul&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Statistics%20%26%20Data%20Science%20Student%20@%20University%20of%20Rajshahi%20%7C%20Aspiring%20AI/ML%20Engineer&descAlignY=58&descSize=16" width="100%" />
 
-### Statistics & Data Science Student @ University of Rajshahi
-**Aspiring AI/ML Engineer · Python · Machine Learning · Deep Learning**
+<!-- Tagline Pill -->
+<p>
+  <img src="https://img.shields.io/badge/🎓%20Learn%20•%20Build%20•%20Innovate-0f172a?style=for-the-badge&logoColor=38bdf8&color=1e1b4b" alt="Learn Build Innovate" />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ArnabChandraPaul-181717?style=for-the-badge&logo=github)](https://github.com/ArnabChandraPaul)
-[![YouTube](https://img.shields.io/badge/YouTube-PandaCodeACP-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@PandaCodeACP)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm an undergraduate student of **Statistics and Data Science at the University of Rajshahi, Bangladesh**. I enjoy combining statistics, mathematics, and programming to understand data and solve practical problems.
-
-- 🎓 **Education:** Statistics & Data Science, University of Rajshahi
-- 🌍 **Location:** Rajshahi, Bangladesh
-- 🧠 **Interests:** Artificial Intelligence, Machine Learning, Deep Learning
-- 💻 **Programming:** Python
-- 📊 **Data tools:** NumPy, Pandas, Matplotlib, Plotly
-- 🌱 **Currently learning:** Machine Learning fundamentals and model development
-- 🎯 **Career goal:** Become an AI/ML Engineer and contribute to impactful projects
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-**Currently exploring**
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-</div>
-
-## 🚀 Featured Project
-
-### 🏏 IPL Player vs Bowler Analysis
-
-A cricket analytics project exploring player-versus-bowler matchups using IPL ball-by-ball data.
-
-- **Tools:** Python, Pandas, JSON
-- **Focus:** Data processing, statistical analysis, and cricket analytics
-- **Repository:** [Explore my GitHub repositories](https://github.com/ArnabChandraPaul?tab=repositories)
-
-> Replace the repository link above with the exact project URL when you choose which repository to feature.
-
-## 📊 GitHub Dashboard
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ArnabChandraPaul&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnabChandraPaul&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ArnabChandraPaul&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArnabChandraPaul)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@PandaCodeACP)
+<!-- Status & Social Links -->
+<p>
+  <img src="https://img.shields.io/badge/●_Available-064e3b?style=for-the-badge&labelColor=064e3b&color=10b981" alt="Available" />
+  <a href="https://github.com/ArnabChandraPaul">
+    <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.youtube.com">
+    <img src="https://img.shields.io/badge/YouTube-0f172a?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" />
+  </a>
+  <a href="https://www.linkedin.com">
+    <img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="mailto:palarnab87@gmail.com">
+    <img src="https://img.shields.io/badge/palarnab87@gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/📍_Rajshahi,_Bangladesh_🇧🇩-0f172a?style=for-the-badge" alt="Location" />
+</p>
 
 </div>
 
 ---
 
+<!-- Dashboard Grid Layout (Profile Card + About Me) -->
+<table>
+  <tr>
+    <td width="35%" valign="top" align="center">
+      <br />
+      <!-- Note: Replace the URL below with your actual avatar image URL uploaded to your GitHub repo -->
+      <img src="https://github.com/ArnabChandraPaul.png" width="160" style="border-radius: 50%; border: 3px solid #8b5cf6;" alt="Arnab Chandra Paul" />
+      <h3>Arnab Chandra Paul</h3>
+      <p><code>AI/ML Enthusiast</code></p>
+      <hr />
+      <p align="left">
+        📍 <b>Location:</b> Rajshahi, Bangladesh 🇧🇩<br/>
+        ✉️ <b>Email:</b> <a href="mailto:palarnab87@gmail.com">palarnab87@gmail.com</a><br/>
+        🟢 <b>Status:</b> Available for collaborations
+      </p>
+    </td>
+    <td width="65%" valign="top">
+      <h3>👤 About Me</h3>
+      <p>
+        I'm a Statistics and Data Science undergraduate at the <b>University of Rajshahi</b>, passionate about <b>AI</b>, <b>Machine Learning</b> and <b>Deep Learning</b>. I love turning data into insights and building intelligent solutions for a better future.
+      </p>
+      <p>
+        🚀 <b>Goal:</b> Become an AI/ML Engineer
+      </p>
+      <hr />
+      <h3>🛠️ Tech Stack</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+        <img src="https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy&logoColor=013243" alt="NumPy" />
+        <img src="https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&logo=pandas&logoColor=150458" alt="Pandas" />
+        <img src="https://img.shields.io/badge/Matplotlib-0f172a?style=for-the-badge&logo=plotly&logoColor=11557c" alt="Matplotlib" />
+        <img src="https://img.shields.io/badge/Plotly-0f172a?style=for-the-badge&logo=plotly&logoColor=3F4F75" alt="Plotly" />
+        <img src="https://img.shields.io/badge/Scikit--Learn-0f172a?style=for-the-badge&logo=scikit-learn&logoColor=F7931E" alt="Scikit-Learn" />
+        <img src="https://img.shields.io/badge/PyTorch-0f172a?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/TensorFlow-0f172a?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- Featured Project & Live GitHub Stats Grid -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⭐ Featured Project</h3>
+      <h4>🏏 IPL Player vs Bowler Analysis</h4>
+      <p>
+        Analyzed IPL player-versus-bowler matchups using Python and Pandas to uncover deep statistical performance insights and head-to-head trends.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/Data_Analysis-0ea5e9?style=flat-square" />
+      </p>
+      <a href="https://github.com/ArnabChandraPaul?tab=repositories">
+        <img src="https://img.shields.io/badge/Explore_Project_➔-6d28d9?style=for-the-badge" alt="Explore Project" />
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>📊 GitHub Stats</h3>
+      <img src="https://github-readme-stats.vercel.app/api?username=ArnabChandraPaul&show_icons=true&bg_color=090d16&title_color=38bdf8&text_color=e2e8f0&icon_color=8b5cf6&border_color=1e293b&hide_border=false" width="100%" alt="GitHub Stats" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>🔥 Contribution Streak</h3>
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArnabChandraPaul&background=090d16&ring=10b981&fire=f59e0b&currStreakLabel=38bdf8&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&border=1e293b" width="100%" alt="GitHub Streak" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>💻 Top Languages</h3>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnabChandraPaul&layout=donut&bg_color=090d16&title_color=38bdf8&text_color=e2e8f0&border_color=1e293b" width="90%" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- Footer Quote & Wave -->
 <div align="center">
-
-*"Learning every day, building step by step, and turning ideas into reality."*
-
-⭐ **Thanks for visiting my profile!**
-
+  <p><i>“Learning every day, building step by step, and turning ideas into reality.”</i></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:1e1b4b,100:090d16&height=100&section=footer" width="100%" />
 </div>
