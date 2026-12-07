@@ -1,22 +1,86 @@
-<h1 align="center">Hi 👋, I'm ARNAB CHANDRA PAUL</h1>
-<h3 align="center">Statistics & Data Science Student @ University of Rajshahi from Bangladesh | Aspiring AI/ML Engineer</h3>
+# Hi 👋, I'm Arnab Chandra Paul
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=arnabchandrapaul" alt="arnabchandrapaul" /></a> </p>
+### Statistics & Data Science Student @ University of Rajshahi | Aspiring AI/ML Engineer
 
-- 🌱 I’m currently learning **Data Science, ML, AI, Statistics**
+I'm a Statistics and Data Science undergraduate at the **University of Rajshahi, Bangladesh**, passionate about using mathematics, statistics, and programming to solve real-world problems.
 
-- 👨‍💻 All of my projects are available at [https://github.com/ArnabChandraPaul?tab=repositories](https://github.com/ArnabChandraPaul?tab=repositories)
+My primary interests are **Artificial Intelligence, Machine Learning, Deep Learning, and Data Science**. I'm continuously learning and building projects to develop my skills and become an AI/ML Engineer.
 
-- 📫 How to reach me **palarnab87@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/https://www.facebook.com/arnab.paul.501151" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/arnab.paul.501151" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/00arnab00_02/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/00arnab00_02/" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://www.youtube.com/@pandacodeacp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@pandacodeacp" height="30" width="40" /></a>
+## 👨‍💻 About Me
+
+- 🎓 Studying Statistics & Data Science at the University of Rajshahi.
+- 🌍 Based in Bangladesh.
+- 🧠 Interested in Artificial Intelligence, Machine Learning & Deep Learning.
+- 📊 Enjoy working with data, statistics, and mathematical problems.
+- 🌱 Currently improving my Python and Machine Learning skills.
+- 🎯 Goal: Become an AI/ML Engineer and work on impactful international projects.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Data Science & Visualization
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+
+### Currently Exploring
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🏏 IPL Player vs Bowler Analysis
+A Python and Pandas-based cricket analytics project analyzing IPL player-versus-bowler matchups using ball-by-ball JSON data.
+
+**Technologies:** Python, Pandas, JSON, Data Analysis
+
+[View Project →](https://github.com/ArnabChandraPaul)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ArnabChandraPaul&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnabChandraPaul&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ArnabChandraPaul&theme=tokyonight&hide_border=true" />
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=arnabchandrapaul&show_icons=true&locale=en&layout=compact" alt="arnabchandrapaul" /></p>
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/ArnabChandraPaul">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.youtube.com/@PandaCodeACP">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="mailto:palarnab87@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Learning every day, building step by step, and turning ideas into reality."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
