@@ -10,7 +10,7 @@
 <td width="62%" valign="middle">
 
 <a href="https://github.com/ArnabChandraPaul">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&vCenter=true&width=520&lines=%F0%9F%91%8B+Hi%2C+I'm+Arnab+Chandra+Paul;%F0%9F%8E%93+Statistics+%26+Data+Science+%40+University+of+Rajshahi;%F0%9F%90%8D+Python+%7C+Pandas+%7C+NumPy+%7C+SQL;%F0%9F%A4%96+Becoming+a+Data+Scientist+%2F+ML+%2F+AI+Engineer;%F0%9F%8E%A5+I+teach+coding+on+YouTube+%E2%80%94+PandaCodeACP" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&vCenter=true&width=600&lines=%F0%9F%91%8B+Hi%2C+I'm+Arnab+Chandra+Paul;%F0%9F%8E%93+Studying+at+University+of+Rajshahi;%F0%9F%90%BC+I+teach+coding+on+my+YouTube+channel+PandaCodeACP;%F0%9F%A4%96+Interested+in+Data+Science%2C+Machine+Learning+%26+AI" alt="typing" />
 </a>
 
 <br/>
