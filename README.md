@@ -1,8 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0d1117,50:58a6ff,100:a371f7&text=Arnab%20Chandra%20Paul&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=twinkling&desc=Future%20Data%20Scientist%20%7C%20ML%20%2F%20AI%20Engineer&descAlignY=60&descSize=20" width="100%" alt="header"/>
-
+  <img src="assets/header-wave.svg" width="100%" alt="Arnab Chandra Paul - Student of University of Rajshahi"/>
 </div>
 
 <table width="100%">
@@ -10,25 +8,27 @@
 <td width="62%" valign="middle">
 
 <a href="https://github.com/ArnabChandraPaul">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&vCenter=true&width=600&lines=%F0%9F%91%8B+Hi%2C+I'm+Arnab+Chandra+Paul;%F0%9F%8E%93+Studying+at+University+of+Rajshahi;%F0%9F%90%BC+I+teach+coding+on+my+YouTube+channel+PandaCodeACP;%F0%9F%A4%96+Interested+in+Data+Science%2C+Machine+Learning+%26+AI" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=A855F7&vCenter=true&width=600&lines=%F0%9F%91%8B+Hi%2C+I'm+Arnab+Chandra+Paul;%F0%9F%8E%93+Studying+at+University+of+Rajshahi;%F0%9F%90%BC+I+teach+coding+on+my+YouTube+Channel;%F0%9F%A4%96+Interested+in+Data+Science%2C+Machine+Learning+%26+AI" alt="typing" />
 </a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/📍_Rajshahi-Bangladesh-006a4e?style=for-the-badge&labelColor=f42a41" />
-<img src="https://img.shields.io/badge/🎓_Dept.-Statistics_%26_Data_Science-58a6ff?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🏛️_University_of-Rajshahi-a371f7?style=for-the-badge" />
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=ArnabChandraPaul&label=Profile%20Views&color=58a6ff&style=for-the-badge)
-[![Followers](https://img.shields.io/github/followers/ArnabChandraPaul?style=for-the-badge&logo=github&color=a371f7)](https://github.com/ArnabChandraPaul?tab=followers)
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4cd.svg" height="30" align="center" /> &nbsp;**RAJSHAHI, BANGLADESH**
+
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f393.svg" height="30" align="center" /> &nbsp;**DEPT. STATISTICS & DATA SCIENCE**
+
+<img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f3db.svg" height="30" align="center" /> &nbsp;**UNIVERSITY OF RAJSHAHI**
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=ArnabChandraPaul&label=Profile%20Views&color=a855f7&style=for-the-badge)
+[![Followers](https://img.shields.io/github/followers/ArnabChandraPaul?style=for-the-badge&logo=github&color=7c3aed)](https://github.com/ArnabChandraPaul?tab=followers)
 
 </td>
 <td width="38%" align="center" valign="middle">
 
-<!-- 🐼 Welcome Panda (animated) -->
-<img src="assets/panda-welcome.svg" width="280" alt="Welcome Panda"/>
+<!-- 🐼 Panda GIF: আপনার panda.gif ফাইলটি assets ফোল্ডারে আপলোড করুন (assets/panda.gif) -->
+<img src="assets/panda.gif" width="280" alt="Welcome Panda"/>
 
 </td>
 </tr>
@@ -36,23 +36,19 @@
 
 ---
 
-## 📬 &nbsp;Contact Me — Let's Connect!
+## 📬 &nbsp;Contact Me
 
-<div align="center">
+<img src="https://cdn.simpleicons.org/gmail/EA4335" height="40" align="center" /> &nbsp; **[palarnab87@gmail.com](mailto:palarnab87@gmail.com)**
 
-<a href="mailto:palarnab87@gmail.com">
-  <img src="https://img.shields.io/badge/📧_Email_Me-palarnab87@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<img src="https://cdn.simpleicons.org/facebook/1877F2" height="40" align="center" /> &nbsp; **[Facebook — Arnab Chandra Paul](https://www.facebook.com/share/1AGqqXeTej/)**
 
-<br/><br/>
+<img src="https://cdn.simpleicons.org/facebook/0866FF" height="40" align="center" /> &nbsp; **[Facebook Page — Coding Classes](https://www.facebook.com/share/1CS4Vrcmve/)**
 
-<a href="https://www.facebook.com/share/1AGqqXeTej/"><img src="https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://www.facebook.com/share/1CS4Vrcmve/"><img src="https://img.shields.io/badge/Facebook_Page-Coding_Classes-0866FF?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-<a href="https://youtube.com/@pandacodeacp?si=_EQlmlk90erqrEr8"><img src="https://img.shields.io/badge/YouTube-PandaCodeACP-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-<a href="https://www.instagram.com/00arnab00_02?jplx=MWZocmhyb2UzejZobw=="><img src="https://img.shields.io/badge/Instagram-00arnab00__02-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href="https://github.com/ArnabChandraPaul"><img src="https://img.shields.io/badge/GitHub-ArnabChandraPaul-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<img src="https://cdn.simpleicons.org/youtube/FF0000" height="40" align="center" /> &nbsp; **[YouTube — PandaCodeACP](https://youtube.com/@pandacodeacp?si=_EQlmlk90erqrEr8)**
 
-</div>
+<img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" align="center" /> &nbsp; **[Instagram — 00arnab00_02](https://www.instagram.com/00arnab00_02?jplx=MWZocmhyb2UzejZobw==)**
+
+<img src="https://cdn.simpleicons.org/github/ffffff" height="40" align="center" /> &nbsp; **[GitHub — ArnabChandraPaul](https://github.com/ArnabChandraPaul)**
 
 ---
 
@@ -84,42 +80,7 @@ ArnabChandraPaul().say_hi()
 ## 🛠️ &nbsp;Skills & Tools
 
 <div align="center">
-
-| Tool | Logo | Proficiency | Level |
-|:-----|:----:|:------------|:------|
-| **Python** | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> | ![](https://geps.dev/progress/95) | **95%** |
-| **Pandas** | <img src="https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white" /> | ![](https://geps.dev/progress/90) | **90%** |
-| **NumPy** | <img src="https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white" /> | ![](https://geps.dev/progress/90) | **90%** |
-| **Matplotlib** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="22" /> | ![](https://geps.dev/progress/85) | **85%** |
-| **Plotly** | <img src="https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" /> | ![](https://geps.dev/progress/90) | **90%** |
-| **MS Word + PowerPoint** | <img src="https://img.shields.io/badge/-Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white" /> <img src="https://img.shields.io/badge/-PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white" /> | ![](https://geps.dev/progress/98) | **98%** |
-| **MS Excel** | <img src="https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" /> | ![](https://geps.dev/progress/90) | **90%** |
-| **Power BI** | <img src="https://img.shields.io/badge/-Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" /> | ![](https://geps.dev/progress/70) | **70%** |
-| **PostgreSQL** | <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> | ![](https://geps.dev/progress/80) | **80%** |
-| **Adobe Illustrator** | <img src="https://img.shields.io/badge/-Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white" /> | ![](https://geps.dev/progress/70) | **70%** |
-| **Adobe Photoshop** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg" height="22" /> | ![](https://geps.dev/progress/60) | **60%** |
-| **Canva** | <img src="https://img.shields.io/badge/-Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" /> | ![](https://geps.dev/progress/99) | **99%** |
-| **HTML** | <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> | ![](https://geps.dev/progress/40) | **40%** |
-
-</div>
-
-### ⚡ Tech Stack at a Glance
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" />
-<img src="https://img.shields.io/badge/Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" />
-<img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-
+  <img src="assets/skills-rings.svg" width="100%" alt="Skills and proficiency rings"/>
 </div>
 
 ---
@@ -128,9 +89,9 @@ ArnabChandraPaul().say_hi()
 
 <div align="center">
 
-| 🎨 Graphic Designing | 📊 Presentation | 📈 Data Analysis |
+| 📈 Data Analysis | 🎨 Graphic Designing | 📊 Presentation |
 |:---:|:---:|:---:|
-| Illustrator · Photoshop · Canva | PowerPoint · Canva | Python · Pandas · SQL · Power BI |
+| Python · Pandas · SQL · Power BI | Illustrator · Photoshop · Canva | PowerPoint · Canva |
 
 </div>
 
@@ -143,17 +104,17 @@ ArnabChandraPaul().say_hi()
 <!-- 👉 নিচের REPO_NAME_1..4 জায়গায় আপনার পিন করা রিপোজিটরির আসল নাম বসান -->
 
 <a href="https://github.com/ArnabChandraPaul/REPO_NAME_1">
-  <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=ArnabChandraPaul&repo=REPO_NAME_1&theme=tokyonight&hide_border=true" />
+  <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=ArnabChandraPaul&repo=REPO_NAME_1&theme=radical&hide_border=true&border_radius=16" />
 </a>
 <a href="https://github.com/ArnabChandraPaul/REPO_NAME_2">
-  <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=ArnabChandraPaul&repo=REPO_NAME_2&theme=tokyonight&hide_border=true" />
+  <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=ArnabChandraPaul&repo=REPO_NAME_2&theme=radical&hide_border=true&border_radius=16" />
 </a>
 
 <a href="https://github.com/ArnabChandraPaul/REPO_NAME_3">
-  <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=ArnabChandraPaul&repo=REPO_NAME_3&theme=tokyonight&hide_border=true" />
+  <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=ArnabChandraPaul&repo=REPO_NAME_3&theme=radical&hide_border=true&border_radius=16" />
 </a>
 <a href="https://github.com/ArnabChandraPaul/REPO_NAME_4">
-  <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=ArnabChandraPaul&repo=REPO_NAME_4&theme=tokyonight&hide_border=true" />
+  <img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=ArnabChandraPaul&repo=REPO_NAME_4&theme=radical&hide_border=true&border_radius=16" />
 </a>
 
 </div>
@@ -181,22 +142,33 @@ ArnabChandraPaul().say_hi()
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ArnabChandraPaul&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnabChandraPaul&layout=compact&theme=tokyonight&hide_border=true" />
+<!-- 🧊 3D contribution chart (auto-generated by .github/workflows/profile-3d.yml) -->
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=ArnabChandraPaul&theme=tokyonight&hide_border=true" />
+<!-- 🌐 Animated stats cards (live) -->
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=ArnabChandraPaul&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=20&card_width=420&bg_color=0:1a0d3a,100:0a0518&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&ring_color=a855f7&custom_title=Arnab%27s%20GitHub%20Stats&disable_animations=false" />
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnabChandraPaul&layout=donut-vertical&hide_border=true&border_radius=20&bg_color=0:1a0d3a,100:0a0518&title_color=c084fc&text_color=e9d5ff&langs_count=6" />
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=ArnabChandraPaul&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" />
+<img src="https://streak-stats.demolab.com?user=ArnabChandraPaul&hide_border=true&border_radius=20&background=1a0d3a&stroke=a855f7&ring=a855f7&fire=c084fc&currStreakNum=e9d5ff&sideNums=e9d5ff&currStreakLabel=c084fc&sideLabels=c084fc&dates=a78bfa&date_format=j%20M%5B%20Y%5D" />
+
+<br/>
+
+<!-- 📈 Animated activity graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArnabChandraPaul&bg_color=0d0720&color=c084fc&line=a855f7&point=ffffff&area=true&area_color=7c3aed&hide_border=true&radius=16&custom_title=Contribution%20Activity" width="100%" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=ArnabChandraPaul&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1" />
 
 </div>
 
 ---
 
-## 🐍 &nbsp;Contribution Snake & ✈️ Plane
+## 🐍 &nbsp;Contribution Snake & ✈️ Panda Code Plane
 
 <div align="center">
 
@@ -209,8 +181,8 @@ ArnabChandraPaul().say_hi()
 
 <br/>
 
-<!-- ✈️ Plane flies below the snake and blasts every green box -->
-<img src="assets/plane-attack.svg" width="100%" alt="plane hitting green boxes"/>
+<!-- ✈️ Plane flies below and blasts the green boxes that spell PANDA CODE -->
+<img src="assets/panda-code-plane.svg" width="100%" alt="PANDA CODE made of green boxes, hit by a plane"/>
 
 </div>
 
@@ -220,8 +192,10 @@ ArnabChandraPaul().say_hi()
 
 ### 💬 *"Data tells stories — I'm learning to listen."*
 
-<a href="mailto:palarnab87@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-palarnab87@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:palarnab87@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-palarnab87@gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:a371f7,50:58a6ff,100:0d1117&section=footer" width="100%" alt="footer"/>
+<br/><br/>
+
+<img src="assets/footer-wave.svg" width="100%" alt="footer"/>
 
 </div>
