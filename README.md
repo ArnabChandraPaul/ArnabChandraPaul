@@ -38,28 +38,28 @@
 
 ## 📬 &nbsp;Contact Me
 
-<table width="100%">
+<div align="center">
+<table>
 <tr>
-<td width="50%" valign="top">
-
-<a href="mailto:palarnab87@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="40" align="center" /> &nbsp;<b>palarnab87@gmail.com</b></a>
-<br/><br/>
-<a href="https://www.facebook.com/share/1AGqqXeTej/"><img src="https://cdn.simpleicons.org/facebook/1877F2" height="40" align="center" /> &nbsp;<b>Facebook — Arnab Chandra Paul</b></a>
-<br/><br/>
-<a href="https://www.facebook.com/share/1CS4Vrcmve/"><img src="https://cdn.simpleicons.org/facebook/0866FF" height="40" align="center" /> &nbsp;<b>Facebook Page — Coding Classes</b></a>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://youtube.com/@pandacodeacp?si=_EQlmlk90erqrEr8"><img src="https://cdn.simpleicons.org/youtube/FF0000" height="40" align="center" /> &nbsp;<b>YouTube — PandaCodeACP</b></a>
-<br/><br/>
-<a href="https://www.instagram.com/00arnab00_02?jplx=MWZocmhyb2UzejZobw=="><img src="https://cdn.simpleicons.org/instagram/E4405F" height="40" align="center" /> &nbsp;<b>Instagram — 00arnab00_02</b></a>
-<br/><br/>
-<a href="https://github.com/ArnabChandraPaul"><img src="https://cdn.simpleicons.org/github/a855f7" height="40" align="center" /> &nbsp;<b>GitHub — ArnabChandraPaul</b></a>
-
-</td>
+<td align="center" width="70"><a href="mailto:palarnab87@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="44" /></a></td>
+<td align="left" width="300"><a href="mailto:palarnab87@gmail.com"><b>Email</b></a><br/><sub>palarnab87@gmail.com</sub></td>
+<td align="center" width="70"><a href="https://youtube.com/@pandacodeacp?si=_EQlmlk90erqrEr8"><img src="https://cdn.simpleicons.org/youtube/FF0000" height="44" /></a></td>
+<td align="left" width="300"><a href="https://youtube.com/@pandacodeacp?si=_EQlmlk90erqrEr8"><b>YouTube</b></a><br/><sub>PandaCodeACP</sub></td>
+</tr>
+<tr>
+<td align="center" width="70"><a href="https://www.facebook.com/share/1AGqqXeTej/"><img src="https://cdn.simpleicons.org/facebook/1877F2" height="44" /></a></td>
+<td align="left" width="300"><a href="https://www.facebook.com/share/1AGqqXeTej/"><b>Facebook</b></a><br/><sub>Arnab Chandra Paul</sub></td>
+<td align="center" width="70"><a href="https://www.instagram.com/00arnab00_02?jplx=MWZocmhyb2UzejZobw=="><img src="https://cdn.simpleicons.org/instagram/E4405F" height="44" /></a></td>
+<td align="left" width="300"><a href="https://www.instagram.com/00arnab00_02?jplx=MWZocmhyb2UzejZobw=="><b>Instagram</b></a><br/><sub>00arnab00_02</sub></td>
+</tr>
+<tr>
+<td align="center" width="70"><a href="https://www.facebook.com/share/1CS4Vrcmve/"><img src="https://cdn.simpleicons.org/facebook/0866FF" height="44" /></a></td>
+<td align="left" width="300"><a href="https://www.facebook.com/share/1CS4Vrcmve/"><b>Facebook Page</b></a><br/><sub>Coding Classes</sub></td>
+<td align="center" width="70"><a href="https://github.com/ArnabChandraPaul"><img src="https://cdn.simpleicons.org/github/a855f7" height="44" /></a></td>
+<td align="left" width="300"><a href="https://github.com/ArnabChandraPaul"><b>GitHub</b></a><br/><sub>ArnabChandraPaul</sub></td>
 </tr>
 </table>
+</div>
 
 ---
 
