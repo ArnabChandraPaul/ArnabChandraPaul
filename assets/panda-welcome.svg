@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="320" viewBox="0 0 300 320">
+<style>
+.bob{animation:bob 2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.wave{animation:wave .7s ease-in-out infinite alternate;transform-origin:215px 235px}
+@keyframes wave{from{transform:rotate(-25deg)}to{transform:rotate(25deg)}}
+.blink{animation:blink 4s infinite;transform-origin:150px 145px}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.pop{animation:pop 2.5s ease-in-out infinite;transform-origin:150px 40px}
+@keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+text{font-family:Segoe UI,Arial,sans-serif}
+</style>
+<g class="pop"><rect x="40" y="8" width="220" height="48" rx="24" fill="#58a6ff"/><path d="M135 56 L150 72 L165 56Z" fill="#58a6ff"/>
+<text x="150" y="39" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Welcome! 👋 স্বাগতম</text></g>
+<g class="bob">
+<ellipse cx="150" cy="255" rx="62" ry="55" fill="#fff" stroke="#222" stroke-width="3"/>
+<ellipse cx="108" cy="295" rx="22" ry="16" fill="#222"/><ellipse cx="192" cy="295" rx="22" ry="16" fill="#222"/>
+<ellipse cx="100" cy="240" rx="16" ry="30" fill="#222" transform="rotate(15 100 240)"/>
+<g class="wave"><ellipse cx="215" cy="215" rx="16" ry="32" fill="#222" transform="rotate(-20 215 215)"/></g>
+<circle cx="95" cy="110" r="24" fill="#222"/><circle cx="205" cy="110" r="24" fill="#222"/>
+<circle cx="150" cy="150" r="70" fill="#fff" stroke="#222" stroke-width="3"/>
+<ellipse cx="120" cy="145" rx="17" ry="23" fill="#222" transform="rotate(25 120 145)"/>
+<ellipse cx="180" cy="145" rx="17" ry="23" fill="#222" transform="rotate(-25 180 145)"/>
+<g class="blink"><circle cx="122" cy="145" r="6" fill="#fff"/><circle cx="178" cy="145" r="6" fill="#fff"/>
+<circle cx="123" cy="146" r="3" fill="#222"/><circle cx="177" cy="146" r="3" fill="#222"/></g>
+<ellipse cx="150" cy="168" rx="9" ry="6" fill="#222"/>
+<path d="M135 180 Q150 196 165 180" stroke="#222" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="108" cy="175" r="8" fill="#ffb3c1" opacity=".7"/><circle cx="192" cy="175" r="8" fill="#ffb3c1" opacity=".7"/>
+</g></svg>
