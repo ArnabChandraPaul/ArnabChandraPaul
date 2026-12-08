@@ -125,15 +125,6 @@ ArnabChandraPaul().say_hi()
 
 ---
 
-## 📊 &nbsp;GitHub Stats
-
-<div align="center">
-  <!-- 🧊 Auto-generated every 6 hours by .github/workflows/stats.yml -->
-  <img src="assets/github-stats.svg" width="100%" alt="GitHub stats"/>
-</div>
-
----
-
 ## 🐍 &nbsp;Contribution Snake & ✈️ Panda Code Plane
 
 <div align="center">
